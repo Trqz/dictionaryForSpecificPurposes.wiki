@@ -60,3 +60,62 @@ Reference: [List of words](https://www.computerhope.com/jargon/program.htm)
 * Data type
 * API
 
+## A
+* Agile development
+* Algorithm
+* Array
+
+## B
+* Backend
+* Binary
+* Boolean
+* Bug
+
+## C
+* CamelCase
+* Char
+* Class
+* Compilation
+* Data Type
+* DOM
+
+## D
+* Else
+* Equal
+* Error
+
+## F
+* For
+* Foreach
+* Framework
+* Front end
+* Function
+
+## G
+* GitHub
+* Glitch
+
+## H
+* Hello World
+
+## I
+* If
+* Int
+
+## J
+* JSON
+
+## K
+* Kit
+
+## L
+* Label
+* Library
+
+## M
+* Method
+
+## N
+* 
+
+
