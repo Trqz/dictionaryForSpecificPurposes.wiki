@@ -75,8 +75,8 @@ Reference: [List of words](https://www.computerhope.com/jargon/program.htm)
 * CamelCase
 * Char
 * Class
-* Color Schemes 
-* Color Standards
+* Color Schemes ok
+* Color Standards ok
 * Compilation
 * Data Type
 * DOM
