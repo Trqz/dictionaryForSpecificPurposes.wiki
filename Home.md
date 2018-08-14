@@ -85,6 +85,7 @@ Reference: [List of words](https://www.computerhope.com/jargon/program.htm)
 * Error
 
 ## F
+* False
 * For
 * Foreach
 * Framework
@@ -116,6 +117,47 @@ Reference: [List of words](https://www.computerhope.com/jargon/program.htm)
 * Method
 
 ## N
-* 
+* NaN
+
+## O
+* Object
+
+## P
+* Parse
+* Push
+
+## Q
+* Quick-and-dirty
+
+## R
+* Random
+
+## S
+* Syntax error
+
+## T
+* True
+
+## U
+* Undefined
+
+## V
+* Value
+* Var
+* Vector
+
+## W
+* While
+
+## X
+* XML
+* XSL
+* XSLT
+
+## Y
+* Y combinator
+
+## Z
+* Zombie
 
 
