@@ -63,7 +63,7 @@ Reference: [List of words](https://www.computerhope.com/jargon/program.htm)
 ## A
 * Agile development **OK**
 * Algorithm OK
-* Array
+* Array ok
 
 ## B
 * Backend
