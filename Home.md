@@ -85,7 +85,7 @@ Reference: [List of words](https://www.computerhope.com/jargon/program.htm)
 ## D
 * Else
 * Equal
-* Error
+* Error **ok**
 
 ## F
 * False
