@@ -61,7 +61,7 @@ Reference: [List of words](https://www.computerhope.com/jargon/program.htm)
 * API
 
 ## A
-* Agile development
+* Agile development **OK**
 * Algorithm OK
 * Array
 
@@ -75,10 +75,10 @@ Reference: [List of words](https://www.computerhope.com/jargon/program.htm)
 * CamelCase
 * Char
 * Class
-* Color Schemes ok
-* Color Standards ok
+* Color Schemes *ok*
+* Color Standards *ok*
 * Compilation
-* css ok
+* CSS *ok*
 * Data Type
 * DOM
 
