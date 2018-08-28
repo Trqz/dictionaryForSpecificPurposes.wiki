@@ -67,9 +67,9 @@ Reference: [List of words](https://www.computerhope.com/jargon/program.htm)
 
 ## B
 * Backend
-* Binary
+* Binary **ok**
 * Boolean
-* Bug
+* Bug **ok**
 
 ## C
 * CamelCase
