@@ -62,7 +62,7 @@ Reference: [List of words](https://www.computerhope.com/jargon/program.htm)
 
 ## A
 * Agile development
-* Algorithm
+* Algorithm OK
 * Array
 
 ## B
@@ -78,6 +78,7 @@ Reference: [List of words](https://www.computerhope.com/jargon/program.htm)
 * Color Schemes ok
 * Color Standards ok
 * Compilation
+* css ok
 * Data Type
 * DOM
 
