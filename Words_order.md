@@ -7,20 +7,20 @@ Reference: [List of words](https://www.computerhope.com/jargon/program.htm)
 * 1GL
 
 ## A
-* Agile development
+* Agile development **ok**
 * AIML
-* Algorithm
+* Algorithm **ok**
 * API
 * ASCII
 * Assembly
-* Array
+* Array **ok**
 
 ## B
 * Backend
-* Binary
+* Binary **ok**
 * Boolean
 * brainf*ck
-* Bug
+* Bug **ok**
 
 ## C
 * C
@@ -34,7 +34,11 @@ Reference: [List of words](https://www.computerhope.com/jargon/program.htm)
 * Column
 * Compilation
 * Cookie
-* CSS
+* CSS ok
+* Color Schemes ok
+* Color Standards ok
+
+
 
 ## D
 * Data Type
@@ -62,6 +66,7 @@ Reference: [List of words](https://www.computerhope.com/jargon/program.htm)
 * Hello World
 * HTML
 * HTTP
+* HTTP Error **ok**
 * Hyperlink
 
 ## I
