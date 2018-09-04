@@ -95,12 +95,12 @@ Reference: [List of words](https://www.computerhope.com/jargon/program.htm)
 * NBSP
 
 ## O
-* Object
+* Object ok
 
 ## P
 * Parse
 * Pascal
-* PHP
+* PHP ok
 * Program
 * Push
 * Python
